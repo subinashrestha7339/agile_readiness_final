@@ -1,0 +1,1 @@
+<?php include __DIR__.'/course_view.php';
